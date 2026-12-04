@@ -30,6 +30,19 @@
   },
   "manga": [
     {
+      "id": 1796409234946,
+      "judul": "Dungeon Master Madarame",
+      "peran": "Translator",
+      "genre": "Isekai, Action, Comedic, Fantasy, Monsters",
+      "status": "finished",
+      "rating": "8.37",
+      "penggemar": "989",
+      "linkManga": "https://www.re-yume.my.id/2026/05/dungeon-master-madarame-playing-by.html",
+      "sinopsis": "Madarame adalah seorang penjudi handal lalu tiba-tiba terisekai ke dunia lain di dalam sebuah gua, yang lalu ia diberikan sebuah misi untuk membangun dungeon sendiri tetapi dengan aturan yang sangat ketat, sehingga ia memikirkan sebuah ide untuk memanipulasi aturan tersebut.",
+      "cover": "img/img-1796409219584.jpg",
+      "chapters": []
+    },
+    {
       "id": 1796408900934,
       "judul": "Dark Gathering",
       "peran": "Translator",

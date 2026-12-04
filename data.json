@@ -4,10 +4,10 @@
     "peran": "Translator • Cleaner • Typesetter",
     "foto": "img/img-1796393339413.webp",
     "bio": "Berpengalaman dalam menerjemahkan, membersihkan panel (cleaning/redrawing), dan menyusun teks komik dengan fokus pada ketepatan nuansa bahasa serta kenyamanan baca. Terbuka untuk komisi.",
-        "tombol": [
+            "tombol": [
       { "teks": "📚 Daftar Manga", "link": "#daftar-manga", "utama": true },
       { "teks": "✉️ Hubungi via Email", "link": "mailto:ridhopansya33@gmail.com", "utama": false },
-      { "teks": "💬 dori.martinez", "utama": false },
+      { "teks": "💬 dori.martinez", "link": "https://discord.com/app", "utama": false },
       { "teks": "☕ Traktir", "link": "https://tako.id/Weezo", "utama": false }
     ]
 

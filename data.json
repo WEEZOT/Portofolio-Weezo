@@ -19,6 +19,19 @@
   },
   "manga": [
     {
+      "id": 1796399757223,
+      "judul": "Enigmatica",
+      "peran": "Translator, Typesetter",
+      "genre": "Historical, Mystery, Action, Thriller",
+      "status": "ongoing",
+      "rating": "8.14 / 10",
+      "penggemar": "767",
+      "linkManga": "https://www.re-yume.my.id/2026/05/enigmatica.html",
+      "sinopsis": "Perang Dunia II. Di balik konflik mengerikan yang diketahui semua orang, terdapat sebuah perang rahasia yang tak diketahui siapa pun. Para pembuat kode dan pemecah kode. Sebuah kisah yang mengungkap kehidupan para pria yang lenyap ke dalam bayang-bayang sejarah.",
+      "cover": "img/img-1796399753179.jpg",
+      "chapters": []
+    },
+    {
       "id": 1796398507997,
       "judul": "Hyoukaku no Meteoria",
       "peran": "Translator ",

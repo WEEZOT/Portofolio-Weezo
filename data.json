@@ -30,6 +30,19 @@
   },
   "manga": [
     {
+      "id": 1796409684005,
+      "judul": "Sensen Senki",
+      "peran": "Translator, Typesetter",
+      "genre": "Action, Drama, Fantasy, Sci-fi",
+      "status": "ongoing",
+      "rating": "8.38",
+      "penggemar": "1.369",
+      "linkManga": "https://www.re-yume.my.id/2026/10/sensen-senki.html",
+      "sinopsis": "Di masa perang, ketika dunia terpecah menjadi beberapa kerajaan, seorang anak laki-laki ditangkap dan dijadikan budak setelah seorang panglima perang yang perkasa menaklukkan negerinya. Meskipun tanah airnya kini hancur lebur, anak itu menolak menyerah pada keputusasaan, dan bersumpah suatu hari nanti akan membebaskan rakyat negeri ini dari tirani sang panglima perang. Untuk mewujudkan impian terbesarnya, ia bertekad menjadi seorang \"Sage,\" sosok yang kekuatannya melampaui batas-batas manusia!",
+      "cover": "img/img-1796409679947.jpg",
+      "chapters": []
+    },
+    {
       "id": 1796409465854,
       "judul": "Empyreal Cabinet",
       "peran": "Translator",

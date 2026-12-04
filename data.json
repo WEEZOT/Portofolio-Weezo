@@ -19,18 +19,6 @@
   },
   "manga": [
     {
-      "id": 1796393744739,
-      "judul": "Dark Gathering",
-      "peran": "Translator",
-      "status": "ongoing",
-      "rating": "9",
-      "penggemar": "90k",
-      "linkManga": "#",
-      "sinopsis": "",
-      "cover": "https://via.placeholder.com/400x250/1f2430/f1f5f9?text=No+Cover",
-      "chapters": []
-    },
-    {
       "id": 1,
       "judul": "Judul Manga Pertama",
       "cover": "https://via.placeholder.com/400x250/1f2430/f1f5f9?text=Cover+Manga",

@@ -17,24 +17,5 @@
       }
     ]
   },
-  "manga": [
-    {
-      "id": 1,
-      "judul": "Judul Manga Pertama",
-      "cover": "https://via.placeholder.com/400x250/1f2430/f1f5f9?text=Cover+Manga",
-      "peran": "Translator & Cleaner",
-      "status": "ongoing",
-      "rating": "8.7 / 10",
-      "penggemar": "45.2K",
-      "sinopsis": "Sinopsis singkat tentang cerita manga ini.",
-      "linkManga": "https://contoh-web-scans.com/manga-1",
-      "chapters": [
-        {
-          "nama": "Chapter 19",
-          "tanggal": "Des 2026",
-          "link": "https://contoh-web-scans.com/manga-1/ch-19"
-        }
-      ]
-    }
-  ]
+  "manga": []
 }

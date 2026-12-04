@@ -422,4 +422,115 @@
         <div class="form-group"><label>Peran / Keahlian</label><input id="ep-peran" value="${p.peran}" /></div>
         <div class="form-group"><label>Bio Singkat</label><textarea id="ep-bio" rows="4">${p.bio}</textarea></div>
         <div class="form-group"><label>Ganti Foto Profil (dari Galeri)</label><input type="file" id="ep-foto" accept="image/*" /></div>
+        <button class="btn btn-primary" style="width:100%;" onclick="prosesSimpanProfil()">Simpan Profil</button>
+      `;
+      document.getElementById("modal-admin").classList.add("show");
+    }
+
+    async function prosesSimpanProfil() {
+      const fileInput = document.getElementById("ep-foto");
+      if (fileInput.files.length > 0) {
+        showToast("Mengunggah foto profil...", 0);
+        try {
+          appData.profil.foto = await uploadGambarKeGitHub(fileInput.files[0]);
+        } catch (e) { return showToast(e.message, 4000); }
+      }
+      appData.profil.nama = document.getElementById("ep-nama").value;
+      appData.profil.peran = document.getElementById("ep-peran").value;
+      appData.profil.bio = document.getElementById("ep-bio").value;
+      tutupModal("modal-admin");
+      await simpanDataKeGitHub("Update profil via Mode Admin");
+    }
+
+    // FORM TAMBAH MANGA
+    function bukaFormManga() {
+      document.getElementById("admin-modal-title").textContent = "Tambah Proyek Manga Baru";
+      document.getElementById("admin-modal-body").innerHTML = `
+        <div class="form-group"><label>Judul Manga</label><input id="em-judul" placeholder="Contoh: Dark Gathering" /></div>
+        <div class="form-group"><label>Peran Kamu</label><input id="em-peran" placeholder="Translator / Cleaner / Typesetter" /></div>
+        <div class="form-group"><label>Status</label>
+          <select id="em-status"><option value="ongoing">Ongoing</option><option value="finished">Finished</option></select>
+        </div>
+        <div class="form-group"><label>Rating</label><input id="em-rating" placeholder="Contoh: 8.8 / 10" /></div>
+        <div class="form-group"><label>Jumlah Penggemar</label><input id="em-fans" placeholder="Contoh: 50K" /></div>
+        <div class="form-group"><label>Link Halaman Manga</label><input id="em-link" placeholder="https://..." /></div>
+        <div class="form-group"><label>Sinopsis Singkat</label><textarea id="em-sinopsis" rows="3"></textarea></div>
+        <div class="form-group"><label>Upload Cover Manga (dari Galeri)</label><input type="file" id="em-cover" accept="image/*" /></div>
+        <button class="btn btn-primary" style="width:100%;" onclick="prosesTambahManga()">Simpan Proyek</button>
+      `;
+      document.getElementById("modal-admin").classList.add("show");
+    }
+
+    async function prosesTambahManga() {
+      let coverUrl = "https://via.placeholder.com/400x250/1f2430/f1f5f9?text=No+Cover";
+      const fileInput = document.getElementById("em-cover");
+      if (fileInput.files.length > 0) {
+        showToast("Mengunggah cover manga...", 0);
+        try {
+          coverUrl = await uploadGambarKeGitHub(fileInput.files[0]);
+        } catch (e) { return showToast(e.message, 4000); }
+      }
+
+      const newManga = {
+        id: Date.now(),
+        judul: document.getElementById("em-judul").value,
+        peran: document.getElementById("em-peran").value,
+        status: document.getElementById("em-status").value,
+        rating: document.getElementById("em-rating").value || "-",
+        penggemar: document.getElementById("em-fans").value || "-",
+        linkManga: document.getElementById("em-link").value || "#",
+        sinopsis: document.getElementById("em-sinopsis").value,
+        cover: coverUrl,
+        chapters: []
+      };
+
+      appData.manga.unshift(newManga);
+      tutupModal("modal-admin");
+      await simpanDataKeGitHub(`Tambah manga: ${newManga.judul}`);
+    }
+
+    async function hapusManga(id) {
+      if (!confirm("Yakin ingin menghapus proyek manga ini?")) return;
+      appData.manga = appData.manga.filter(m => m.id !== id);
+      await simpanDataKeGitHub("Hapus proyek manga");
+    }
+
+    // FORM TAMBAH CHAPTER
+    function bukaFormChapter(mangaId) {
+      tutupModal("modal-chapter");
+      document.getElementById("admin-modal-title").textContent = "Tambah Chapter Baru";
+      document.getElementById("admin-modal-body").innerHTML = `
+        <div class="form-group"><label>Nama Chapter</label><input id="ec-nama" placeholder="Contoh: Chapter 20" /></div>
+        <div class="form-group"><label>Bulan / Tanggal</label><input id="ec-tgl" placeholder="Contoh: Des 2026" /></div>
+        <div class="form-group"><label>Link Chapter</label><input id="ec-link" placeholder="https://..." /></div>
+        <button class="btn btn-primary" style="width:100%;" onclick="prosesTambahChapter(${mangaId})">Simpan Chapter</button>
+      `;
+      document.getElementById("modal-admin").classList.add("show");
+    }
+
+    async function prosesTambahChapter(mangaId) {
+      const m = appData.manga.find(x => x.id === mangaId);
+      if (!m) return;
+      m.chapters.unshift({
+        nama: document.getElementById("ec-nama").value,
+        tanggal: document.getElementById("ec-tgl").value,
+        link: document.getElementById("ec-link").value
+      });
+      tutupModal("modal-admin");
+      await simpanDataKeGitHub(`Tambah chapter di ${m.judul}`);
+    }
+
+    async function hapusChapter(mangaId, chIndex) {
+      if (!confirm("Hapus chapter ini?")) return;
+      const m = appData.manga.find(x => x.id === mangaId);
+      if (!m) return;
+      m.chapters.splice(chIndex, 1);
+      tutupModal("modal-chapter");
+      await simpanDataKeGitHub(`Hapus chapter di ${m.judul}`);
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
       

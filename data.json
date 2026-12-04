@@ -17,18 +17,5 @@
       }
     ]
   },
-  "manga": [
-    {
-      "id": 1796394560608,
-      "judul": "Hyoukaku no Meteoria",
-      "peran": "Translator",
-      "status": "ongoing",
-      "rating": "8.6 / 10",
-      "penggemar": "362",
-      "linkManga": "https://www.re-yume.my.id/2026/12/hyoukaku-no-meteoria-chapter-111-fix.html",
-      "sinopsis": "Di dunia di mana bahan bakar fosil khusus yang dikenal sebagai batu bara Meteorian telah menjadi sumber bahan bakar utama, mesin uap telah merevolusi dunia. Kanata, seorang penambang batu bara muda, terus belajar dengan tekun meski berada dalam keadaan yang sangat sulit. Suatu hari, saat menembus lapisan bijih baru, Kanata menyadari bahwa roda takdir telah mulai berputar baginya—saat ia mengungkap rahasia mengerikan Meteoria!",
-      "cover": "img/img-1796394551638.jpeg",
-      "chapters": []
-    }
-  ]
+  "manga": []
 }

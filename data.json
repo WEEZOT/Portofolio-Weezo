@@ -1,12 +1,20 @@
 {
   "profil": {
-    "nama": "Nama Lengkap / Nama Pena",
+    "nama": "WEEZO",
     "peran": "Manga Translator • Cleaner • Typesetter",
-    "foto": "https://via.placeholder.com/150/181b24/a5b4fc?text=Foto",
-    "bio": "Berpengalaman dalam menerjemahkan, membersihkan panel (cleaning/redrawing), dan menyusun teks komik dengan fokus pada ketepatan nuansa bahasa serta kenyamanan baca. Terbuka untuk kesempatan di industri penerbitan resmi.",
+    "foto": "img/img-1796393130874.jpg",
+    "bio": "Berpengalaman dalam menerjemahkan, membersihkan panel (cleaning/redrawing), dan menyusun teks komik dengan fokus pada ketepatan nuansa bahasa serta kenyamanan baca. Terbuka untuk komisi.",
     "tombol": [
-      { "teks": "📚 Daftar Manga", "link": "#daftar-manga", "utama": true },
-      { "teks": "✉️ Hubungi via Email", "link": "mailto:emailkamu@gmail.com", "utama": false }
+      {
+        "teks": "📚 Daftar Manga",
+        "link": "#daftar-manga",
+        "utama": true
+      },
+      {
+        "teks": "✉️ Hubungi via Email",
+        "link": "mailto:emailkamu@gmail.com",
+        "utama": false
+      }
     ]
   },
   "manga": [
@@ -21,7 +29,11 @@
       "sinopsis": "Sinopsis singkat tentang cerita manga ini.",
       "linkManga": "https://contoh-web-scans.com/manga-1",
       "chapters": [
-        { "nama": "Chapter 19", "tanggal": "Des 2026", "link": "https://contoh-web-scans.com/manga-1/ch-19" }
+        {
+          "nama": "Chapter 19",
+          "tanggal": "Des 2026",
+          "link": "https://contoh-web-scans.com/manga-1/ch-19"
+        }
       ]
     }
   ]

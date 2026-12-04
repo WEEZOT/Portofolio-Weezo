@@ -30,6 +30,19 @@
   },
   "manga": [
     {
+      "id": 1796408900934,
+      "judul": "Dark Gathering",
+      "peran": "Translator",
+      "genre": "Horror, Drama, Action, Supernatural, Mystery",
+      "status": "ongoing",
+      "rating": "9.2 / 10",
+      "penggemar": "22k",
+      "linkManga": "https://www.re-yume.my.id/2024/07/dark-gathering.html",
+      "sinopsis": "Keitarou, yang selalu memiliki kecenderungan untuk menarik roh, dipekerjakan sebagai tutor untuk seorang gadis kecil bernama Yayoi yang dapat melihat roh dan sedang mencari roh yang mengambil ibunya.",
+      "cover": "img/img-1796408898408.jpg",
+      "chapters": []
+    },
+    {
       "id": 1796399757223,
       "judul": "Enigmatica",
       "peran": "Translator, Typesetter",

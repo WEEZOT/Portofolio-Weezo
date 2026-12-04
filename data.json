@@ -30,6 +30,19 @@
   },
   "manga": [
     {
+      "id": 1796411105016,
+      "judul": "Nijigahara Holograph",
+      "peran": "Translator, Typesetter",
+      "genre": "Phycological, Drama, Mystery, Tragedy",
+      "status": "finished",
+      "rating": "7.78",
+      "penggemar": "3.043",
+      "linkManga": "https://www.re-yume.my.id/2025/11/nijigahara-holograph.html",
+      "sinopsis": "Suzuki adalah seorang anak laki-laki yang bermasalah. Dia telah tinggal bersama orang tua asuh yang tidak peduli hampir sepanjang hidupnya, terasing dari anak-anak lain di sekolah, dengan mentalitas yang sinis dan tidak bahagia. Komatsuzaki adalah seorang pembuli yang kekerasan dan tidak dapat diprediksi, yang cedera kepalanya menyebabkan dia bertindak dengan cara yang misterius dan tidak dapat dijelaskan. Arakawa adalah gadis yang tegas dan normal yang jatuh cinta pada Komatsuzaki, namun tidak pernah bisa memilikinya.\n\nSeorang guru dengan hanya satu mata yang berfungsi. Seorang ibu yang bunuh diri. Seorang putri yang terbaring dalam koma yang tak berkesudahan. Pemerkosaan yang gagal, pembunuhan, pemerasan, penyimpangan seksual, dan ledakan aneh dalam populasi kupu-kupu. Semua elemen ini berputar dalam sebuah cerita yang berlangsung selama 10 tahun, sebuah kisah tentang kegelapan, rasa sakit, dan kiamat. Dan mungkin sedikit harapan dan penebusan. Ini adalah gabungan spiritual antara keburukan suburban yang misantropis ala *Rivers Edge* karya Kyoko Okazaki dan mistisisme aneh ala *Donnie Darko*.",
+      "cover": "img/img-1796411097531.jpg",
+      "chapters": []
+    },
+    {
       "id": 1796410808829,
       "judul": "Yuusha Party wo Tsuihou Sareta Ore daga, Ore kara Sudattekureta you de Ureshii. ……nanode Dai Seijo, Omae ni Otte Korarete wa Komaru nodaga?",
       "peran": "Translator",
